@@ -18,6 +18,10 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 const ciProjects = [
   {
+    elementId: 'igaming-ci-status',
+    repository: 'MilosSreckovic/igaming-qa-ai-lab'
+  },
+  {
     elementId: 'playwright-ci-status',
     repository: 'MilosSreckovic/qa-automation-exercise-typeScript-playwright'
   },
@@ -62,15 +66,20 @@ async function updateCIStatus(project) {
     if (latestRun.conclusion === 'success') {
       element.textContent = '● CI passing';
       element.classList.add('status-success');
-    } else if (latestRun.conclusion === 'failure') {
-      element.textContent = '● CI failing';
-      element.classList.add('status-pending');
     } else {
-      element.textContent = '● CI ' + latestRun.conclusion;
+      element.textContent =
+        latestRun.conclusion === 'failure'
+          ? '● CI failing'
+          : '● CI ' + latestRun.conclusion;
+
       element.classList.add('status-pending');
     }
   } catch (error) {
-    console.warn(`CI status unavailable for ${project.repository}`, error);
+    console.warn(
+      `CI status unavailable for ${project.repository}`,
+      error
+    );
+
     element.textContent = '● Status unavailable';
   }
 }
