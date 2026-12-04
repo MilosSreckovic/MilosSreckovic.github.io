@@ -36,3 +36,21 @@
 .contact-email{margin-top:22px;font-size:14px}
 .contact-email a{color:var(--cyan-light);text-decoration:underline;text-underline-offset:4px}
 .contact-email a:hover{color:#fff}
+
+/* V5: featured QA AI Lab */
+.project-links{display:flex;flex-wrap:wrap;gap:12px 24px}
+.featured-project{grid-column:1/-1;border-color:#367c90;background:linear-gradient(135deg,var(--surface-2),var(--surface));min-width:0}
+.featured-project h3{font-size:clamp(26px,4vw,38px);margin-bottom:4px}
+.featured-subtitle{color:var(--cyan-light);font-weight:700;margin-bottom:16px}
+.featured-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:1px solid var(--border);padding:20px 0}
+.featured-metrics div{display:flex;flex-direction:column}
+.featured-metrics strong{font-size:32px;color:var(--cyan-light);line-height:1.2}
+.featured-metrics span,.featured-experiment small{font-size:13px;color:var(--muted)}
+.featured-experiment{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:18px;margin-bottom:24px}
+.featured-experiment h4{margin:0 0 12px}
+.experiment-label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-top:12px}
+.experiment-track{height:8px;background:var(--border);border-radius:99px;overflow:hidden;margin:7px 0 12px}
+.experiment-track span{display:block;height:100%;border-radius:99px}
+.scripted-bar{width:60%;background:var(--cyan)}
+.ai-bar{width:100%;background:#8ce9c2}
+@media(max-width:650px){.featured-project{padding:20px}.featured-metrics{gap:10px}.featured-metrics strong{font-size:26px}.featured-metrics span{font-size:12px}.experiment-label{flex-wrap:wrap}}
