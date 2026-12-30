@@ -7,5 +7,5 @@
 */
 const CONTACT = {
   email: "milos.sreckovic@m3s-lab.com",
-  endpoint: "",
+  endpoint: "https://formspree.io/f/mwlbzppe",
 };
